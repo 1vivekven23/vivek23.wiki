@@ -1,0 +1,2 @@
+Welcome to the vivek23 wiki!
+Using the guest password, only the home screen of the app is unlocked while all other selected apps continue to be locked. As result, a single application can be used as a comprehensive means for ensuring privacy of a user.
